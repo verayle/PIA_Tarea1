@@ -7,8 +7,8 @@ Tarea de la Unidad 1 del módulo **Programación de Inteligencia Artificial**
 
 ## Contenido del repositorio
 
-- `apartado1_github/` → <qué contiene>
-- `apartado2_python/` → <qué contiene>
-- `apartado3_kaggle/` → <qué contiene>
+- `apartado1_github/` → PDF sobre creación de cuenta en GitHub y creación de repositorio.
+- `apartado2_python/` → Resolución de los problemas de Python
+- `apartado3_kaggle/` → Consulta competición en plataforma IA Kaggle
 
 ## Cómo ejecutar los programas
