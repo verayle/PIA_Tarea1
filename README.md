@@ -3,7 +3,7 @@
 Tarea de la Unidad 1 del módulo **Programación de Inteligencia Artificial**
 (Curso de Especialización en IA y Big Data · IES Augustóbriga · 2026/27).
 
-**Autor:** <tu nombre>
+**Autor:** Sergio Aranda de la Cruz
 
 ## Contenido del repositorio
 
